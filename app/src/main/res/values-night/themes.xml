@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SkyFlow" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#60A5FA</item>
+
+        <item name="weatherAppBackground">@color/bg_dark_mode</item>
+        <item name="mainTextColor">#F8FAFC</item>
+    </style>
+    <style name="Theme.SkyFlow" parent="Base.Theme.SkyFlow" />
+</resources>

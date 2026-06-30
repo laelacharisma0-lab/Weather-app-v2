@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_skyflow_start">#0B0F19</color>
+    <color name="bg_skyflow_end">#13112B</color>
+
+    <color name="glass_card_bg">#09FFFFFF</color>
+    <color name="glass_card_stroke">#16FFFFFF</color>
+    <color name="glass_input_bg">#0DFFFFFF</color>
+
+    <color name="accent_indigo">#6366F1</color>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_teal">#14B8A6</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <color name="bg_light_mode">#F8F9FA</color>
+    <color name="bg_dark_mode">#0F172A</color>
+
+    <color name="purple_500">#FF6200EE</color>
+</resources>
